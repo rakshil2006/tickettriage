@@ -132,7 +132,6 @@ _NO_GRID = dict(gridcolor="rgba(0,0,0,0)", zerolinecolor="rgba(0,0,0,0)")
 # ── Data loading ────────────────────────────────────────────────────────────────
 BASE = Path(__file__).parent
 
-@st.cache_data
 def load_data():
     results_path = BASE / "results.csv"
     tickets_path = BASE / "tickets.csv"
