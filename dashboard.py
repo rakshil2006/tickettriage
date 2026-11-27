@@ -162,7 +162,12 @@ results, tickets, review_log = load_data()
 
 # ── Guard ───────────────────────────────────────────────────────────────────────
 if results is None:
-    st.error("⚠️  `results.csv` not found. Run `python triage.py` first.")
+    st.title("🎫 Support Ticket Triage")
+    st.info(
+        "The dashboard is ready, but no results dataset is included in this "
+        "deployment. Ticket data is excluded from the public repository to "
+        "protect customer information."
+    )
     st.stop()
 
 # ── Sidebar ─────────────────────────────────────────────────────────────────────
