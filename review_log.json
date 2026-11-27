@@ -1,0 +1,128 @@
+[
+  {
+    "id": "T-0007",
+    "confidence": 0.2,
+    "review_reason": "low_confidence (0.20)",
+    "reasoning": "The ticket contains insufficient context or details to classify reliably."
+  },
+  {
+    "id": "T-0046",
+    "confidence": 0.7,
+    "review_reason": "low_confidence (0.70)",
+    "reasoning": "The ticket covers both a billing pricing error and an account modification request."
+  },
+  {
+    "id": "T-0064",
+    "confidence": 0.98,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The user is simply requesting a PDF invoice for their records."
+  },
+  {
+    "id": "T-0082",
+    "confidence": 0.7,
+    "review_reason": "low_confidence (0.70)",
+    "reasoning": "Spans multiple categories including a blocking app crash and a shipping address change request."
+  },
+  {
+    "id": "T-0093",
+    "confidence": 0.3,
+    "review_reason": "low_confidence (0.30)",
+    "reasoning": "The ticket is completely empty and lacks any context for proper classification."
+  },
+  {
+    "id": "T-0097",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The customer is requesting a copy of an invoice for a subscription payment, which is a routine Billing request."
+  },
+  {
+    "id": "T-0115",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The user is asking for a standard PDF receipt copy of a past subscription payment."
+  },
+  {
+    "id": "T-0133",
+    "confidence": 0.85,
+    "review_reason": "urgent_low_confidence (0.85)",
+    "reasoning": "Contains a formal legal and ombudsman threat regarding unresolved issues."
+  },
+  {
+    "id": "T-0137",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "Standard request for a payment receipt."
+  },
+  {
+    "id": "T-0162",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The customer is asking for a PDF copy of an invoice for a subscription payment."
+  },
+  {
+    "id": "T-0165",
+    "confidence": 0.7,
+    "review_reason": "low_confidence (0.70)",
+    "reasoning": "The ticket covers both a blocking app crash preventing device control and an unexpected billing charge."
+  },
+  {
+    "id": "T-0177",
+    "confidence": 1.0,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The user is asking how to download a PDF receipt for a previous subscription payment."
+  },
+  {
+    "id": "T-0181",
+    "confidence": 0.75,
+    "review_reason": "low_confidence (0.75)",
+    "reasoning": "The ticket covers both a blocking app crash issue and a billing receipt request, making it multi-category."
+  },
+  {
+    "id": "T-0193",
+    "confidence": 0.7,
+    "review_reason": "low_confidence (0.70)",
+    "reasoning": "This ticket spans both application crashes and an account lockout, lowering the single-category confidence slightly."
+  },
+  {
+    "id": "T-0203",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "Requesting a receipt for a past subscription payment is a standard billing inquiry."
+  },
+  {
+    "id": "T-0223",
+    "confidence": 0.75,
+    "review_reason": "low_confidence (0.75)",
+    "reasoning": "The ticket covers a wrong product received (Shipping) as well as a feature request (Other), making it slightly ambiguous."
+  },
+  {
+    "id": "T-0224",
+    "confidence": 0.9,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The customer is frustrated about locating an invoice/receipt."
+  },
+  {
+    "id": "T-0228",
+    "confidence": 0.2,
+    "review_reason": "low_confidence (0.20)",
+    "reasoning": "The ticket is nearly empty and lacks sufficient context for reliable classification."
+  },
+  {
+    "id": "T-0261",
+    "confidence": 0.2,
+    "review_reason": "low_confidence (0.20)",
+    "reasoning": "The ticket contains only gibberish test text with no clear issue."
+  },
+  {
+    "id": "T-0279",
+    "confidence": 0.95,
+    "review_reason": "high_risk_keyword_low_priority",
+    "reasoning": "The customer is asking where to download a payment receipt."
+  },
+  {
+    "id": "T-0281",
+    "confidence": 0.75,
+    "review_reason": "low_confidence (0.75)",
+    "reasoning": "The ticket contains a request for a refund and cancellation alongside casual product feedback, lowering the confidence slightly due to mixed content."
+  }
+]
