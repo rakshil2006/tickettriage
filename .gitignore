@@ -1,0 +1,12 @@
+# Environment / secrets
+.env
+
+# Output files
+results.csv
+review_log.json
+tickets.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
